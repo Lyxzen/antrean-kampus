@@ -1,2 +1,21 @@
-Berikut adalah daftar anggota layanan kampus
-1. Muhammad Nauril Akwan, 240131177, Lyxzen, Ketua
+# **Layanan Antrean Kampus**
+
+Proyek mata kuliah **TI3510 Dasar-dasar DevOps dan Otomasi**.
+
+---
+
+## **Deskripsi**
+Web sederhana ini untuk mengelola antrean layanan kampus. Pada tahap ini, proyek baru dalam bentuk kerangka aplikasi.
+
+## **Anggota Tim**
+
+| NAMA | NIM | AKUN GitHub | PERAN |
+| :--- | :--- | :--- | :--- |
+| Muhammad Nauril Akwan | 240131177 | [@lyxzen](https://github.com/lyxzen) | Ketua Tim |
+
+## **Cara menjalankan aplikasi web**
+> *Akan diisi pada pertemuan 9.*
+
+## **Aturan Kerja Tim**
+1. Sistem utama harus dalam keadaan selalu bisa dijalankan.
+2. Jangan menyimpan password, token ataupun public key maupun private key di repositori.
