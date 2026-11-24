@@ -12,7 +12,7 @@ Aplikasi web sederhana ini untuk mengelola antrean layanan kampus. Pada tahap in
 | NAMA | NIM | AKUN GitHub | PERAN |
 | :--- | :--- | :--- | :--- |
 | Muhammad Nauril Akwan | 240131177 | [@lyxzen](https://github.com/lyxzen) | Ketua Tim |
-| Norhafizah | 240131089 | [@hapizahnor685-ctrl] | Anggota Tim |
+| Norhafizah | 240131089 | @hapizahnor685-ctrl | Anggota Tim |
 ## **Cara menjalankan aplikasi web**
 > *Akan diisi pada pertemuan 9.*
 
