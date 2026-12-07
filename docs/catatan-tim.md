@@ -10,3 +10,4 @@
 |Tugas : melakukan pelayanan kampus dan        |
 |        serta mendengarkan laporan mahasiswa. |
 |----------------------------------------------|
+-profil mahasiswa2:pembaruan oleh norhafizah
